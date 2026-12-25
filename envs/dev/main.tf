@@ -32,6 +32,7 @@ module "eks" {
   desired_size       = 3
 }
 
+#comment to trigger CI 
 module "rds" {
   source = "../../modules/rds"
 
